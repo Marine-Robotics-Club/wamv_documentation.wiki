@@ -14,6 +14,14 @@ Trajectory generation is currently under development. We are able to navigate by
  
   
 ## High Level
+This system is currently under development so more details will go here soon, however it will contain some preliminary information. 
+### Autonomy Engine
+This is the system that decides what the vessel is going to do and when
+### Perception System
+#### Detection
+This is the process of getting a positive response on some object of some size in our surroundings. This is fed into the trajectory generation most likely as a cost map to enable obstacle avoidance.
+#### Classification
+Once an object has been detected, it is then sent to the classifier to indicate if this is an object of interest. Positive classifications are then sent to the Autonomy Engine for task related processing.
 
 
 ![WAMV_Software_BD](https://user-images.githubusercontent.com/16947932/182426524-1c82e5cc-d87e-48bc-a2d6-0a593cf45377.png)
