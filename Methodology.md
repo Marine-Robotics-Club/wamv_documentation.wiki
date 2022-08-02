@@ -1,0 +1,1 @@
+The WAMV platform runs Robot Operating System as it's core system. This allows us to maintain a modular system and easily interface with the VRX competition system. 
