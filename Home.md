@@ -4,8 +4,8 @@ This is the main wiki for working with the WAMV platform at FAU. This will inclu
 
 ## Map
 
-* [### Getting Started](test)
-* #### Getting Access
-* #### Installation Guide
-* ### How it works
+### Getting Started
+* [Getting Access](test)
+* Installation Guide
+### How it works
 * #### Block Diagram
