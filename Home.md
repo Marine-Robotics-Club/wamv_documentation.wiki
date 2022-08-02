@@ -5,7 +5,7 @@ This is the main wiki for working with the WAMV platform at FAU. This will inclu
 ## Map
 
 ### Getting Started
-* [Getting Access](test)
+* [Getting Access](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Getting-Access)
 * Installation Guide
 ### How it works
 * #### Block Diagram
