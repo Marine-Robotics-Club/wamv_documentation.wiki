@@ -10,8 +10,12 @@ This is the main wiki for working with the WAMV platform at FAU. This will inclu
 * [Methodology](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Methodology)
 * [Block Diagram](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Block-Diagram)
 * [Hardware](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Hardware)
+### Deploy
+* [Procedure](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Procedure)
+* [Commands](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Commands)
 ### Upkeep
 * [Submodules](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Submodules)
 * [Common Errors and Solutions](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Common-Errors-and-Solutions)
 * [Healthy Practices](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Healthy-Practices)
-* [Using Github](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Using-Github)
+* [Using GitHub](https://github.com/Marine-Robotics-Club/wamv_documentation/wiki/Using-Github)
+
